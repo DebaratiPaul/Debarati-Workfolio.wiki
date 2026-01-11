@@ -4,6 +4,11 @@
 3. [Here's What They Mean](#heres-what-they-mean)
 
 # Welcome to the Debarati-Workfolio wiki!
+Let's watch a video:
+<div align="left">
+<a href="https://youtu.be/pQI64hD2sJw?si=b1cAKAZa1ez5bl2I">
+<img src=
+
 
 ## Understanding How Deba Works
 Deba learned 3 words today: 
