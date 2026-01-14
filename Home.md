@@ -7,7 +7,9 @@
 Let's watch a video:
 <div align="left">
 <a href="https://youtu.be/pQI64hD2sJw?si=b1cAKAZa1ez5bl2I">
-<img src=
+<img src="https://github.com/DebaratiPaul/Debarati-Workfolio/blob/main/5eb1c2fca47efe9ba0acd9d644dc1102.jpg">
+</a>
+</div>
 
 
 ## Understanding How Deba Works
